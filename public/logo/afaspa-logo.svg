@@ -1,0 +1,20 @@
+// ============================================================
+//  LOGO AFASPA - SUBSTITUA ESTE ARQUIVO PELA LOGO REAL
+//
+//  1) Salve a logo oficial em:  public/logo/afaspa-logo.png
+//  2) Se preferir fundo transparente salve como .png (recomendado)
+//  3) O componente <Logo> em src/components/ui/Logo.tsx já aponta
+//     para /logo/afaspa-logo.png e exibe este placeholder caso o
+//     arquivo não exista.
+// ============================================================
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="120" viewBox="0 0 440 120">
+  <rect width="440" height="120" rx="14" fill="#0B1F4D"/>
+  <!-- Taça de Higeia placeholder -->
+  <circle cx="52" cy="52" r="20" fill="none" stroke="#EC1E79" stroke-width="6"/>
+  <path d="M40 52 a12 12 0 0 1 24 0" fill="none" stroke="#EC1E79" stroke-width="6"/>
+  <g transform="translate(28,72)">
+    <path d="M0 20 L48 20 L40 34 L8 34 Z" fill="#EC1E79"/>
+  </g>
+  <text x="96" y="66" font-family="Archivo, sans-serif" font-weight="900" font-size="26" fill="#ffffff">AFASPA</text>
+  <text x="96" y="92" font-family="Inter, sans-serif" font-size="12" fill="#F277B4">ASSOCIAÇÃO FARMACÊUTICA DE AÇÃO SOCIAL<br/>E PROFISSIONAL DO PARÁ</text>
+</svg>
